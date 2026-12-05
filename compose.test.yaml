@@ -1,0 +1,18 @@
+services:
+  postgres:
+    cpuset: "0-3"
+    mem_limit: 1536m
+  access:
+    cpuset: "0-3"
+    mem_limit: 512m
+  placement:
+    cpuset: "0-3"
+    mem_limit: 768m
+  gateway:
+    cpuset: "0-3"
+    mem_limit: 256m
+    environment:
+      AUTH_REQUESTS_PER_MINUTE: ${TEST_AUTH_REQUESTS_PER_MINUTE:-60}
+      AUTH_TOTAL_PER_MINUTE: ${TEST_AUTH_TOTAL_PER_MINUTE:-300}
+    ports: !override
+      - 127.0.0.1:${TEST_HTTP_PORT:-18190}:8000

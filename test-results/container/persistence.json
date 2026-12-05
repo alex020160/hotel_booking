@@ -1,0 +1,10 @@
+{
+  "all_four_containers_recreated": true,
+  "same_volume": true,
+  "booking_api_unchanged": true,
+  "full_booking_row_unchanged": true,
+  "existing_session_valid": true,
+  "web_page_status": 200,
+  "probe_booking_removed": true,
+  "volume_name": "hotel-booking-verify_pgdata"
+}

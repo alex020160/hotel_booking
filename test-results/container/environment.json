@@ -1,0 +1,80 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-05T23:50:38.414594+03:00",
+  "compose": "5.8.1",
+  "docker_desktop": "Docker Desktop 4.101.0 (247714)",
+  "engine": {
+    "ServerVersion": "29.10.1",
+    "OSType": "linux",
+    "Architecture": "x86_64",
+    "NCPU": 4,
+    "MemTotal": 4108902400,
+    "KernelVersion": "6.18.58.1-microsoft-standard-WSL2"
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "fastapi": "0.165.0",
+    "sqlalchemy": "2.1.9",
+    "alembic": "1.20.1",
+    "postgresql": "18.4 (Debian 18.4-1.pgdg12+1)"
+  },
+  "containers": {
+    "postgres": {
+      "id": "35321101e1cd20bd01fa54b4bb7c9455c008218e9f73e73ee99e71b5e6e5dd01",
+      "image": "sha256:882236b897e39051d2368c5ccc6cda944904723506b2dfc97f2a8f5bc9afa382",
+      "health": "healthy",
+      "memory_limit_bytes": 1610612736,
+      "cpuset": "0-3",
+      "published_ports": {
+        "5432/tcp": null
+      },
+      "oom_killed": false
+    },
+    "access": {
+      "id": "7008b861357aa5e9624c910291d9d131cf82d41e4c02f0c331163d2f9879c50d",
+      "image": "sha256:60d1cf3b472b7e70d0492fead2be72691448fd8d559643eabed6abdf093755f2",
+      "health": "healthy",
+      "memory_limit_bytes": 536870912,
+      "cpuset": "0-3",
+      "published_ports": {},
+      "oom_killed": false
+    },
+    "placement": {
+      "id": "111f430eb2d10a288d5961cbf21c3facf7bb0e8ab315763055332bc88fd98879",
+      "image": "sha256:1434eb27e7832dac1e6adc63d9696109437b3471cb8d89c22467352c168a738c",
+      "health": "healthy",
+      "memory_limit_bytes": 805306368,
+      "cpuset": "0-3",
+      "published_ports": {},
+      "oom_killed": false
+    },
+    "gateway": {
+      "id": "b7c7f727f93ae88f3e67e8efad7b513655e6738525408bc94568d55d4b8a8547",
+      "image": "sha256:6bec370b6e3d466f7bd42eb5428712753a6c64253fadcf41e83608903c7ded51",
+      "health": "healthy",
+      "memory_limit_bytes": 268435456,
+      "cpuset": "0-3",
+      "published_ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18190"
+          }
+        ]
+      },
+      "oom_killed": false
+    }
+  },
+  "application_memory_limit_bytes": 3221225472,
+  "gateway_url": "http://127.0.0.1:18190",
+  "other_running_containers": [
+    "hotel-booking-verify-gateway-1",
+    "hotel-booking-verify-access-1",
+    "hotel-booking-verify-placement-1",
+    "hotel-booking-verify-postgres-1",
+    "hotel-booking-gateway-1",
+    "hotel-booking-access-1",
+    "hotel-booking-placement-1",
+    "hotel-booking-postgres-1"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "test_containers_stopped": true,
+  "test_volume_retained": true,
+  "main_local_1_1_ready": true,
+  "existing_container_instance_version": "1.0.0",
+  "existing_container_instance_preserved": true,
+  "default_auth_limits_verified": {
+    "AUTH_REQUESTS_PER_MINUTE": "60",
+    "AUTH_TOTAL_PER_MINUTE": "300"
+  },
+  "application_source_matches_repository": true
+}

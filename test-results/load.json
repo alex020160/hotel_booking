@@ -1,0 +1,64 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-05T23:43:31.122973+03:00",
+  "python": "3.12.8",
+  "os": "Windows-10-10.0.19045-SP0",
+  "logical_cpus": 16,
+  "ram_gib": 15.34,
+  "host_fields_describe": "load generator; server resources recorded separately",
+  "concurrent_users": 10,
+  "distinct_accounts": 10,
+  "mode": "closed loop, no think time; all requests through Gateway",
+  "warmup": {
+    "configured_seconds": 120,
+    "actual_seconds": 120.182,
+    "requests": 5279,
+    "requests_per_second": 43.93,
+    "statuses": {
+      "200": 5279
+    },
+    "mean_ms": 224.46,
+    "p50_ms": 209.52,
+    "p95_ms": 340.62,
+    "p99_ms": 457.48,
+    "max_ms": 2784.52,
+    "unexpected_error_percent": 0.0
+  },
+  "measurement": {
+    "configured_seconds": 300,
+    "actual_seconds": 300.229,
+    "requests": 13521,
+    "requests_per_second": 45.04,
+    "statuses": {
+      "200": 13521
+    },
+    "mean_ms": 220.74,
+    "p50_ms": 206.71,
+    "p95_ms": 346.3,
+    "p99_ms": 444.25,
+    "max_ms": 2599.94,
+    "unexpected_error_percent": 0.0
+  },
+  "criteria_met_on_this_host": true,
+  "deployment": "Docker Compose",
+  "server": {
+    "engine_logical_cpus": 4,
+    "engine_memory_bytes": 4108902400,
+    "application_memory_limit_bytes": 3221225472,
+    "cpuset": "0-3 shared by all four application containers",
+    "background_containers": [
+      "hotel-booking-gateway-1",
+      "hotel-booking-access-1",
+      "hotel-booking-placement-1",
+      "hotel-booking-postgres-1"
+    ]
+  },
+  "dataset": {
+    "users": 1000,
+    "hotels": 2,
+    "rooms": 100,
+    "bookings": 10000
+  },
+  "all_containers_healthy_after": true,
+  "logs_contain_service_secrets": false
+}

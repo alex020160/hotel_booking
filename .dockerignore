@@ -8,3 +8,6 @@ test-results
 
 .local/
 .local-tests/
+.local*/
+.env.*
+!.env.example
