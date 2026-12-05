@@ -1,0 +1,17 @@
+{
+  "access_stopped": {
+    "health": 200,
+    "ready": 503,
+    "protected_api": 503,
+    "seconds": 2.547
+  },
+  "database_stopped": {
+    "ready": 503,
+    "seconds": 1.5
+  },
+  "placement_restart": {
+    "booking_unchanged": true,
+    "ready": 200
+  },
+  "date": "2026-12-05T22:34:36.848688+03:00"
+}

@@ -1,0 +1,108 @@
+{
+  "browser": "Chrome headless",
+  "page_errors": [],
+  "created_bookings": 1,
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels/3b7726a5-2612-52f0-a39c-eeaa79f291bc/rooms",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels/28c0afa7-d56f-550e-9642-189adf0cd593/rooms",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels/3b7726a5-2612-52f0-a39c-eeaa79f291bc/categories",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels/3b7726a5-2612-52f0-a39c-eeaa79f291bc/categories",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/availability",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/bookings",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/availability",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/me/bookings",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/bookings/11fbb061-2bce-45d3-b2a5-dba8c44d4cee",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/bookings/11fbb061-2bce-45d3-b2a5-dba8c44d4cee/cancel",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/me/bookings",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels/3b7726a5-2612-52f0-a39c-eeaa79f291bc/rooms",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels/28c0afa7-d56f-550e-9642-189adf0cd593/rooms",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels/3b7726a5-2612-52f0-a39c-eeaa79f291bc/categories",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/hotels/3b7726a5-2612-52f0-a39c-eeaa79f291bc/categories",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/users",
+      "status": 200
+    }
+  ],
+  "result": "passed"
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05T22:37:46.212390+03:00",
+  "browser": "Chrome headless",
+  "flows": [
+    "password_confirmation",
+    "guest_registration",
+    "new_guest_booking_card_cancel",
+    "server_logout",
+    "staff_assigned_hotel_only",
+    "assignment_prefill",
+    "admin_block_unblock"
+  ],
+  "page_errors": [],
+  "result": "passed",
+  "mobile_width": 390
+}

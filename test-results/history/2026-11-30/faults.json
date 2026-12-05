@@ -1,0 +1,15 @@
+{
+  "access_unavailable": {
+    "status": 503,
+    "seconds": 1.019
+  },
+  "database_unavailable": {
+    "status": 503,
+    "seconds": 1.035
+  },
+  "restart_persistence": {
+    "id_unchanged": true,
+    "dates_unchanged": true,
+    "status_unchanged": true
+  }
+}

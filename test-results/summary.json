@@ -1,0 +1,75 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-05T22:40:37.001551+03:00",
+  "tests": {
+    "total": 47,
+    "integration": 38,
+    "unit": 9,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 84.981
+  },
+  "external_operations": 24,
+  "covered_external_operations": 24,
+  "internal_operations": 3,
+  "ui": {
+    "date": "2026-12-05T22:37:46.212390+03:00",
+    "browser": "Chrome headless",
+    "flows": [
+      "password_confirmation",
+      "guest_registration",
+      "new_guest_booking_card_cancel",
+      "server_logout",
+      "staff_assigned_hotel_only",
+      "assignment_prefill",
+      "admin_block_unblock"
+    ],
+    "page_errors": [],
+    "result": "passed",
+    "mobile_width": 390
+  },
+  "fault_checks": {
+    "access_stopped": {
+      "health": 200,
+      "ready": 503,
+      "protected_api": 503,
+      "seconds": 2.547
+    },
+    "database_stopped": {
+      "ready": 503,
+      "seconds": 1.5
+    },
+    "placement_restart": {
+      "booking_unchanged": true,
+      "ready": 200
+    },
+    "date": "2026-12-05T22:34:36.848688+03:00"
+  },
+  "main_project": {
+    "date": "2026-12-05T22:40:29.206635+03:00",
+    "version": "1.1.0",
+    "url": "http://127.0.0.1:18080",
+    "ready": true,
+    "domain_data_preserved": true,
+    "counts": {
+      "users": 4,
+      "staff_hotels": 1,
+      "hotels": 2,
+      "categories": 4,
+      "rooms": 100,
+      "bookings": 0
+    },
+    "privileged_registration_rejected": true
+  },
+  "logs_contain_known_secrets": false,
+  "test_stand": {
+    "separate_data_directory": true,
+    "users": 4,
+    "hotels": 2,
+    "rooms": 100,
+    "bookings": 0,
+    "base_url": "http://127.0.0.1:18180"
+  },
+  "compose_config": "passed; container runtime not tested",
+  "load_test": "Version 1.0 measurement preserved in history/2026-11-30; version 1.1 load not measured"
+}

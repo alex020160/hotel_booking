@@ -1,0 +1,16 @@
+{
+  "access": {
+    "url": "http://127.0.0.1:18081",
+    "health": 200
+  },
+  "placement": {
+    "url": "http://127.0.0.1:18082",
+    "health": 200
+  },
+  "gateway": {
+    "url": "http://127.0.0.1:18080",
+    "health": 200
+  },
+  "login_and_catalog": "passed",
+  "port_regression_tests": "2 passed"
+}

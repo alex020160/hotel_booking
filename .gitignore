@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+
+.local/
+.local-tests/
+
+.env.*
+!.env.example
+.local*/
+*.pid
+*.dump
+*.backup
+.DS_Store
+Thumbs.db

@@ -1,0 +1,65 @@
+name: hotel-booking
+services:
+  postgres:
+    image: postgres:18.4-bookworm
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+      ACCESS_DB_PASSWORD: ${ACCESS_DB_PASSWORD:?Set ACCESS_DB_PASSWORD}
+      PLACEMENT_DB_PASSWORD: ${PLACEMENT_DB_PASSWORD:?Set PLACEMENT_DB_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./infra/init-databases.sh:/docker-entrypoint-initdb.d/10-databases.sh:ro
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U postgres]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    networks: [backend]
+  access:
+    build: .
+    environment:
+      HOST: 0.0.0.0
+      ACCESS_DATABASE_URL: ${ACCESS_DATABASE_URL:?Set ACCESS_DATABASE_URL}
+      PLACEMENT_URL: http://placement:8000
+      SERVICE_KEY: ${SERVICE_KEY:?Set SERVICE_KEY}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:?Set DEMO_PASSWORD}
+    command: [python, scripts/start_service.py, access]
+    depends_on:
+      postgres: {condition: service_healthy}
+    healthcheck: &app-health
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready',timeout=2)"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    networks: [backend]
+  placement:
+    build: .
+    environment:
+      HOST: 0.0.0.0
+      PLACEMENT_DATABASE_URL: ${PLACEMENT_DATABASE_URL:?Set PLACEMENT_DATABASE_URL}
+      ACCESS_URL: http://access:8000
+      SERVICE_KEY: ${SERVICE_KEY:?Set SERVICE_KEY}
+    command: [python, scripts/start_service.py, placement]
+    depends_on:
+      postgres: {condition: service_healthy}
+    healthcheck: *app-health
+    networks: [backend]
+  gateway:
+    build: .
+    environment:
+      HOST: 0.0.0.0
+      ACCESS_URL: http://access:8000
+      PLACEMENT_URL: http://placement:8000
+      SERVICE_KEY: ${SERVICE_KEY:?Set SERVICE_KEY}
+    command: [python, scripts/start_service.py, gateway]
+    ports: [127.0.0.1:8000:8000]
+    depends_on:
+      access: {condition: service_healthy}
+      placement: {condition: service_healthy}
+    healthcheck: *app-health
+    networks: [backend]
+networks:
+  backend:
+volumes:
+  pgdata:

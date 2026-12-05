@@ -1,0 +1,75 @@
+{
+  "integration_tests": 23,
+  "integration_failures": 0,
+  "external_routes": 19,
+  "data_counts": {
+    "users": 1000,
+    "hotels": 2,
+    "rooms": 100,
+    "bookings": 10000
+  },
+  "logs_contain_plain_credentials": false,
+  "fault_checks": {
+    "access_unavailable": {
+      "status": 503,
+      "seconds": 1.019
+    },
+    "database_unavailable": {
+      "status": 503,
+      "seconds": 1.035
+    },
+    "restart_persistence": {
+      "id_unchanged": true,
+      "dates_unchanged": true,
+      "status_unchanged": true
+    }
+  },
+  "load": {
+    "date": "2026-11-30T22:28:15.476689+03:00",
+    "python": "3.12.14",
+    "os": "Windows-10-10.0.19045-SP0",
+    "logical_cpus": 16,
+    "ram_gib": 15.34,
+    "concurrent_users": 10,
+    "distinct_accounts": 10,
+    "mode": "closed loop, no think time; all requests through Gateway",
+    "warmup": {
+      "configured_seconds": 120,
+      "actual_seconds": 120.063,
+      "requests": 10857,
+      "statuses": {
+        "200": 10857
+      },
+      "mean_ms": 110.43,
+      "p50_ms": 103.95,
+      "p95_ms": 158.64,
+      "p99_ms": 258.2,
+      "max_ms": 413.84,
+      "unexpected_error_percent": 0.0
+    },
+    "measurement": {
+      "configured_seconds": 300,
+      "actual_seconds": 300.064,
+      "requests": 28926,
+      "statuses": {
+        "200": 28926
+      },
+      "mean_ms": 103.66,
+      "p50_ms": 98.24,
+      "p95_ms": 148.67,
+      "p99_ms": 235.92,
+      "max_ms": 378.69,
+      "unexpected_error_percent": 0.0
+    },
+    "criteria_met_on_this_host": true
+  },
+  "compose_config": "passed; engine not running; containers not tested",
+  "fresh_local_start": {
+    "result": "passed",
+    "base_url": "http://127.0.0.1:8000",
+    "fresh_migrations": true,
+    "catalog": true,
+    "create_and_cancel": true,
+    "credentials_in_artifact": false
+  }
+}

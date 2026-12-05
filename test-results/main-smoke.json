@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05T22:40:29.206635+03:00",
+  "version": "1.1.0",
+  "url": "http://127.0.0.1:18080",
+  "ready": true,
+  "domain_data_preserved": true,
+  "counts": {
+    "users": 4,
+    "staff_hotels": 1,
+    "hotels": 2,
+    "categories": 4,
+    "rooms": 100,
+    "bookings": 0
+  },
+  "privileged_registration_rejected": true
+}
