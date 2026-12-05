@@ -67,6 +67,8 @@ $env:PLACEMENT_PORT='18082'
 - [Сценарии ручной проверки](docs/verification.txt)
 - [Полная инструкция запуска](README.txt)
 
+![Поиск свободных номеров](docs/screens/search.png)
+
 ## Структура
 
 | Каталог | Назначение |
